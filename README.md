@@ -15,13 +15,21 @@ One will be for for running the Flask server, and the other for the React server
 ### For Flask
 
 **Requires Python 3.11 or newer.** Check your version with `python --version`
-(on Mac, `python3 --version`).
+(on Mac, you may need `python3 --version`). This app was built for Python 3.15
 
 First, make sure you drop into the `/api` directory, create and then run a virtual environment:
 
+#### For Mac:
 `python -m venv venv && source venv/bin/activate`
 
 (For future sessions, only `source venv/bin/activate` will be needed to start the virtual environment. I recommend aliasing this command!)
+
+Then install all dependencies `pip install -r requirements.txt` (only the first time)
+
+#### For Windows:
+`python -m venv venv && source venv/Scripts/activate`
+
+(For future sessions, only `source venv/Scripts/activate` will be needed to start the virtual environment. I recommend aliasing this command!)
 
 Then install all dependencies `pip install -r requirements.txt` (only the first time)
 
